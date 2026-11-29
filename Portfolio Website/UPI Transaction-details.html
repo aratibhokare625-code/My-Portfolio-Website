@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arati Bhokare | Data Analytics Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Arati Bhokare</h2>
+        <button class="menu-toggle" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-menu">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#certificates">Certificates</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Project Details-->
+    <section class="Project-details">
+        <!--project Heading-->
+        <div class="project-header">
+        <h1>📲 UPI Transaction Analysis Dashboard </h1>
+        <p>
+            📉Interactive Excel Dashboard to analyze  UPI Transactions,payment trends,
+               and transaction performance.
+        </p>
+        <!--Back To Home-->
+        <a href="index.html#projects" class="back-link">    🔙 </a>
+        </div>
+        <!-- Main Project Layout-->
+         <div class="project-layout">
+            <!--left Side: Dashboard Video-->
+            <div class="project-image-box">
+                <h2>Dashboard Preview</h2>
+                <video class="project-video" controls autoplay muted loop playsinline>
+                    <source src="../Projects/UPI/Phonepe screerecording.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <!--Right Side:README-->
+            <div class="project-info">
+                <div class="project-readme">
+                     <h2> Project README</h2>
+                     <h3>PhonePe UPI Transaction </h3>
+                     <h4> Project Overview</h4>
+                     <p>This Project focuses on analyzing UPI transaction data using Microsoft Excel.
+                        The dashboard provides insights into transaction performance,payment trends,and user transaction
+                        patterns through interactive charts and visualizations.
+                         
+                     </p>
+                   
+                    <h3>Project Objectives</h3>
+                    <ul>
+                        <li>Analyze UPI transaction trends.</li>
+                       <li>Understand transaction volume and transaction value.</li>
+                       <li> Identify monthly and yearly transaction patterns.</li>
+                       <li> Compare transaction performance across different categories.</li>
+                        <li>Present important insights through an interactive dashboard.</li>
+                        
+
+                    </ul>
+                    <h3>Tools & Technologies </h3>
+                    <ol>
+                        <li>Microsoft Excel</li>
+                        <li>Pivot Tables</li>
+                        <li>Pivot Charts</li>
+                        <li>Slicers</li>
+                        <li>Data Cleaning</li>
+                        <li>Data Visualization</li>
+                        
+                    </ol>
+                    <h3>Skills Demonstrated</h3>
+                    <ul>
+                        <li>Data Analysis</li>
+                        <li>Data Visualization</li>
+                        <li>Excel Dashboard Development</li>
+                        <li>Data Cleaning</li>
+                        <li>Business Insights</li>
+                    </ul>
+                    <h3>Project Outcome</h3>
+                    <p>Developed an interactive Excel dashboard to unserstand UPI transaction trends and
+                        convert raw transaction data into meaningful business insights.
+                    </p>
+                </div>
+                <!--project Buttons-->
+                <div class="project-actions">
+                    <!--download excel file-->
+                    <a href="../Projects/UPI/phonepay_raw_data.xlsx" class="project-btn"download>Download Project</a>
+                    
+                </div>
+               
+            </div>
+         </div>
+
+    
+    </section>
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector(".nav-menu");
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+    });
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("active");
+        });
+    });
+</script>
+</body>
+
+</html>
