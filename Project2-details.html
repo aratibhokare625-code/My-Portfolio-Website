@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arati Bhokare | Data Analytics Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Arati Bhokare</h2>
+        <button class="menu-toggle" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-menu">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#certificates">Certificates</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Project Details-->
+    <section class="Project-details">
+        <!--project Heading-->
+        <div class="project-header">
+        <h1>🏭 Factory Operations & Machine Downtime Analytics</h1>
+        <p>
+            📈Interactive Tableau Dashboard for Telemetry & Downtime Analysis
+        </p>
+        <!--Back To Home-->
+        <a href="index.html#projects" class="back-link">    🔙 </a>
+        </div>
+        <!-- Main Project Layout-->
+         <div class="project-layout">
+            <!--left Side: Dashboard Video-->
+            <div class="project-image-box">
+                <h2>Dashboard Preview</h2>
+                <video class="project-video" controls autoplay muted loop playsinline>
+                    <source src="../Projects/Tableau Dashboard/Deloitte Data Analytics Tableau Dashboard/tableau.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <!--Right Side:README-->
+            <div class="project-info">
+                <div class="project-readme">
+                     <h2> Project README</h2>
+                     <h3>Deloitte Data Analytics Tableau Dashboard</h3>
+                     <h3> Project Overview</h3>
+                     <p>This Project was created as part of the Deloitte Data Analytics job Simulation.
+                        I Created an Interactive Tableau dashboard using telemetry data to analyze machine downtime across factories and device types.
+                     </p>
+                    <h3>Tools Used</h3>
+                    <p>Tableau</p>
+                    <h3>Key Analysis</h3>
+                    <ul>
+                        <li>Machine downtime</li>
+                       <li>Factory-wise analysis</li>
+                       <li> Device-type analysis</li>
+                       <li> Downtime trends</li>
+                        <li>Interactive data Visualization</li>
+                        
+                    </ul>
+                    <h3>Project Purpose</h3>
+                    <p>The dashboard helps analyze machine downtime data and present useful information through interactive charts and visualizations.</p>
+                    <h3>Skills Demonstrated</h3>
+                    <ul>
+                        <li>Data Analysis</li>
+                        <li>Data Visualization</li>
+                        <li>Tableau</li>
+                        <li>KPI Analysis</li>
+                        <li>Dashboard Development</li>
+                        <li>Data Interpretation</li>
+                    </ul>
+                </div>
+                <!--project Buttons-->
+                <div class="project-actions">
+                    <!--download excel file-->
+                    <a href="../Projects/Tableau Dashboard/Deloitte Data Analytics Tableau Dashboard/Tableau Dashboard.twb" class="project-btn"download>Download Project</a>
+                    
+                </div>
+               
+            </div>
+         </div>
+
+    
+    </section>
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector(".nav-menu");
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+    });
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("active");
+        });
+    });
+</script>
+</body>
+
+</html>

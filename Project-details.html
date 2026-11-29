@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arati Bhokare | Data Analytics Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Arati Bhokare</h2>
+        <button class="menu-toggle" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-menu">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#certificates">Certificates</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Project Details-->
+    <section class="Project-details">
+        <!--project Heading-->
+        <div class="project-header">
+        <h1>🏥Hospital Emergency Room performance & Patient Analytics </h1>
+        <p>
+            📉Interactive Excel Dashboard for Emergency Department Insights
+        </p>
+        <!--Back To Home-->
+        <a href="index.html#projects" class="back-link">    🔙 </a>
+        </div>
+        <!-- Main Project Layout-->
+         <div class="project-layout">
+            <!--left Side: Dashboard Video-->
+            <div class="project-image-box">
+                <h2>Dashboard Preview</h2>
+                <video class="project-video" controls autoplay muted loop playsinline>
+                    <source src="../Projects/Hospital Emergency Room Dashboard/hospital-dashboard.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <!--Right Side:README-->
+            <div class="project-info">
+                <div class="project-readme">
+                     <h2> Project README</h2>
+                     <h3>Hospital Emergency Room Dashboard</h3>
+                     <h3> Project Overview</h3>
+                     <p>This Project is an interactive Excel Dashboard
+                         Created to analyze hospital emergency room data.
+                     </p>
+                    <h3>Tools Used</h3>
+                    <p>Microsoft Excel</p>
+                    <h3>Key Analysis</h3>
+                    <ul>
+                        <li>Total Patient Count</li>
+                       <li>Average Wait Time</li>
+                       <li> Patient Satisfaction Score</li>
+                       <li> Patient Demographics</li>
+                        <li>Patient Inflow and Trends</li>
+                        <li>Monthly Analysis</li>
+
+                    </ul>
+                    <h3>Project Purpose</h3>
+                    <p>The dashboard helps present important emergency room data through KPIs, Charts and Interactive filters.</p>
+                    <h3>Skills Demonstrated</h3>
+                    <ul>
+                        <li>Data Analysis</li>
+                        <li>Data Visualization</li>
+                        <li>Excel Dashboard Development</li>
+                        <li>KPI Analysis</li>
+                    </ul>
+                </div>
+                <!--project Buttons-->
+                <div class="project-actions">
+                    <!--download excel file-->
+                    <a href="../Projects/Hospital Emergency Room Dashboard/Hospital Emergency room Dashboard.xlsx" class="project-btn"download>Download Project</a>
+                    
+                </div>
+               
+            </div>
+         </div>
+
+    
+    </section>
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector(".nav-menu");
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+    });
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("active");
+        });
+    });
+</script>
+</body>
+
+</html>
